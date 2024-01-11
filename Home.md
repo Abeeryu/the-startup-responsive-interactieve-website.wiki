@@ -7,3 +7,5 @@ Welcome to my the-startup-responsive-interactieve-website wiki! Hier kan je mijn
 [3. Bouwen](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/3.-Bouwen)
 
 [4. Integreren](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/4.-Integreren)
+
+[5. Testen](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/5.-Testen)
