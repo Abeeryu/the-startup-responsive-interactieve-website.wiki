@@ -3,3 +3,5 @@ Welcome to my the-startup-responsive-interactieve-website wiki! Hier kan je mijn
 [1. Analyseren](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/1.-Analyseren)
 
 [2. Ontwerpen](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen)
+
+[3. Bouwen](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/3.-Bouwen)
