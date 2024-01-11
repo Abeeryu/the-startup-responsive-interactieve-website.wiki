@@ -1,3 +1,5 @@
 Welcome to my the-startup-responsive-interactieve-website wiki! Hier kan je mijn werk voor Voorhoede bedrijf zien.
 
 [1. Analyseren](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/1.-Analyseren)
+
+[2. Ontwerpen](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen)
