@@ -1,1 +1,1 @@
-Link naar [Read me](https://github.com/Abeeryu/the-startup-responsive-interactieve-website#)
+Link naar [Read me](https://github.com/Abeeryu/the-startup-responsive-interactieve-website#titel)
