@@ -2,4 +2,19 @@
 
 Ik maak altijd kopjes over de aangeboden fasering van de development-lifecycl (Analyseren, Ontwerpen, Bouwen, Integreren, en Testen)
 Ik voeg ook een kopjes die heet (Sprint review en Readme).
-Ik doe op de Home page wat voor inhoud heb ik, dan wordt aan de kijker makelijk om te zien wat voor kopjes heb. Dat vind ik altijd handig!
+Ik doe op de Home page wat voor inhoud heb ik, dan wordt aan de kijker makelijk om te zien wat voor kopjes heb.
+Dat vind ik altijd handig!
+
+![Screenshot 2024-01-24 103935](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/assets/144008500/2a9ab7e9-51d3-4e6c-a675-a4e9f916ea95)
+
+### Wat er wel/minder goed aan?
+
+We hebben besproken met ons team: Akiko, Hadil, Lisa. Wat we hier van vinden.
+ 
+Voor ons is het duidelijk omdat we dit op deze manier doen. Maar je kunt niet makkelijk laten zien hoe je intertatief werkt. Je kunt ook niet zien wanneer je wat hebt gedaan.
+
+
+
+
+
+
