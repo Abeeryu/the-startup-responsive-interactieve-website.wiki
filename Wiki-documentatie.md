@@ -15,10 +15,9 @@ Voor ons is het duidelijk omdat we dit op deze manier doen. Maar je kunt niet ma
 
 ### Wiki ontwerp:
 
-![MicrosoftTeams-image (29)](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/assets/144008500/d7e1a9ed-b6ea-4efd-be13-bfeb07d6d230)
-
 Samen met mijn team hebben we een ontwerp gedacht en gemaakt. Dit ontwerp vonden we dat het een beter ontwerp is.
 
+![MicrosoftTeams-image (29)](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/assets/144008500/d7e1a9ed-b6ea-4efd-be13-bfeb07d6d230)
 
 
 
