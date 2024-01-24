@@ -9,3 +9,5 @@ Welcome to my the-startup-responsive-interactieve-website wiki! Hier kan je mijn
 [4. Integreren](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/4.-Integreren)
 
 [5. Testen](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/5.-Testen)
+
+[6. Sprint review](https://github.com/Abeeryu/the-startup-responsive-interactieve-website/wiki/Sprint-review)
