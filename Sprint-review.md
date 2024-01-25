@@ -8,6 +8,8 @@ Ik heb ook een feedback over mijn CSS (de namegeving van mijn code). Ik heb bijv
 
 Ik heb ook wat tips gekregen over de media query. Ik heb met max-width gewerkt en dat klopt niet en ik moet met min-width werken. Ook het is beter om de media query per onderdeel bij te zetten, omdat niet elke onderdeel heeft hetzelfde breakpoint.
 
+Ik heb ook een tip die is wel interesaant voor mij gekregen over hoe ik een Arabische website kan maken, want arabische alphapet wordt andersom geschreven. Hier kan ik dir=rlt gebruiken om dat te doen.
+
 Ze vinden ook de animatie die ik heb gemaakt wel leuk en overal waren wel tevreden over mijn werk.
 
 
