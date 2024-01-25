@@ -1,4 +1,4 @@
-## Sprint Review:
+## Feedback:
 
 We hebben de sprint review met de opdrachtgever gedaan (Declan en Viktor) om 25/01/2024
 
